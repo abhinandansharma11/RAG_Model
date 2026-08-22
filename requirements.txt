@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-multipart
+datasets
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+requests
+tenacity
+groq
+python-dotenv
+pydantic
+pandas
+numpy
